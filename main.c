@@ -319,7 +319,7 @@ int playGame(int width, int height) {
         if (ateFood) {
             placeFood(map, width, height, &foodX, &foodY);
         }
-
+      
         Sleep(180);
     }
 
