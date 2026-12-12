@@ -2,7 +2,7 @@
 #include "raylib.h"
 
 int main() {
-    InitWindow(800, 600, "Neon Snake");
+    InitWindow(800, 600, "Retro-Slither");
     SetTargetFPS(60);
 
     while (!WindowShouldClose()) {
@@ -10,7 +10,7 @@ int main() {
 
         ClearBackground(Color{15, 15, 35, 255});
 
-        DrawText("NEON SNAKE", 280, 250, 40, SKYBLUE);
+        DrawText("Retro-Slither", 280, 250, 40, SKYBLUE);
         DrawText("Raylib is working!", 300, 310, 20, RAYWHITE);
 
         EndDrawing();
