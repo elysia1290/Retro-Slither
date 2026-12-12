@@ -10,7 +10,7 @@ int main() {
 
         ClearBackground(Color{15, 15, 35, 255});
 
-        DrawText("Retro-Slither", 280, 250, 40, SKYBLUE);
+        DrawText("Retro Slither", 280, 250, 40, SKYBLUE);
         DrawText("Raylib is working!", 300, 310, 20, RAYWHITE);
 
         EndDrawing();
