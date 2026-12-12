@@ -7,7 +7,7 @@
 // Function declarations
 char **createMap(int width, int height);
 void freeMap(char **map, int height);
-void initializeMap(char **map, int width, int height);
+void initializeMap(char **map, int width, int hepight);
 void placeObstacles(char **map, int width, int height);
 void placeFood(char **map, int width, int height, int *foodX, int *foodY);
 void drawGame(char **map, int width, int height,
